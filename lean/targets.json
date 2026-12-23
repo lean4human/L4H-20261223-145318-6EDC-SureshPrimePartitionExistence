@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "d786d204996a249d5d0c6dad9edc5817ff9ca09c93c1d7aa0987a47c911bd0ca",
-      "source": {
-        "revision": "a92fd6a8134deb0d9bc1af7bdd25e3868f54eb1c",
-        "path": "README.md",
-        "sha256": "3ab4cb99f2fc5002ac1e1b142f6b8d2c41f3302a0e2a0f774b54f5e73c239714",
-        "authors": [
-          "Akash Suresh"
-        ],
-        "locator": "OEIS A401145, revision eleven, lines five and eleven. The positivity conjecture, with the starting index from line thirty two.",
-        "prior_credit": "Akash Suresh proposed the conjecture in revision two of OEIS A401145. The Open Math Agents entry gives a parity split. Minhyuk Park and cenyejinxi contributed verifications of a two-part case for even inputs from four through two hundred."
-      },
       "reading": {
         "en": {
           "statement": "Let $n$ be a positive integer. For each unordered partition of $n$ into distinct positive integers, let $P$ be the product of its parts. Write $a(n)$ for the number of such partitions with $n+P$ prime. Is the following true for all positive integers $n$? $$a(n)>0\\quad\\Longleftrightarrow\\quad n\\ne 2.$$",
@@ -35,7 +23,43 @@
           "title": "除了二，每个正整数都能分拆成互异的正整数，使各部分之积加上原数为素数吗？",
           "value": "原数没有上界，分拆的部分数也没有预先限定。要确定二是否是唯一例外。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "One is included and two is required to fail. There is no upper bound.",
+        "correspondence": {
+          "conclusion": "Positivity of the filtered count is equivalent to the input differing from two.",
+          "correspondence": "A positive cardinality means there is at least one qualifying partition. The equivalence includes the failure at two. One is included and two is required to fail. There is no upper bound.",
+          "definitions": "All inputs are positive integers. Order is ignored. Every part is positive and used once in a distinct partition.",
+          "hypotheses": "Every positive integer, with no parity condition.",
+          "reviewer": "site-review-18ETj0HgicyAsIskD0pgPG8WvrQplQZyGX3Jo6griys",
+          "scope": "One is included and two is required to fail. There is no upper bound.",
+          "source_statement": "Let $n$ be a positive integer. For each unordered partition of $n$ into distinct positive integers, let $P$ be the product of its parts. Write $a(n)$ for the number of such partitions with $n+P$ prime. Is the following true for all positive integers $n$? $$a(n)>0\\quad\\Longleftrightarrow\\quad n\\ne 2.$$"
+        },
+        "dependencies": "Mathlib natural number partitions, finite sets, multiset products, list operations, divisibility, parity and primality.",
+        "domains": "All inputs are positive integers. Order is ignored. Every part is positive and used once in a distinct partition.",
+        "evidence": {
+          "audit_sha256": "743f83014329bbe71a65fe9b77b2ede00cfc2ef54352258b122dba0a12728966",
+          "owner_pull_request": 1,
+          "proposal_sha256": "8d13b51bb151d41b99bde3a06a547e493ad9e9cf382d57a51269327712ae617b"
+        },
+        "nonvacuity": "At one the single part gives two. At two the single part gives four. The partition into two ones is excluded.",
+        "preparer": "site-publication-a92fd6a8134deb0d9bc1af7bdd25e3868f54eb1c",
+        "reviewer": "site-review-18ETj0HgicyAsIskD0pgPG8WvrQplQZyGX3Jo6griys",
+        "source_sha256": "3ab4cb99f2fc5002ac1e1b142f6b8d2c41f3302a0e2a0f774b54f5e73c239714",
+        "target_digest": "d786d204996a249d5d0c6dad9edc5817ff9ca09c93c1d7aa0987a47c911bd0ca"
+      },
+      "source": {
+        "authors": [
+          "Akash Suresh"
+        ],
+        "locator": "OEIS A401145, revision eleven, lines five and eleven. The positivity conjecture, with the starting index from line thirty two.",
+        "path": "README.md",
+        "prior_credit": "Akash Suresh proposed the conjecture in revision two of OEIS A401145. The Open Math Agents entry gives a parity split. Minhyuk Park and cenyejinxi contributed verifications of a two-part case for even inputs from four through two hundred.",
+        "revision": "a92fd6a8134deb0d9bc1af7bdd25e3868f54eb1c",
+        "sha256": "3ab4cb99f2fc5002ac1e1b142f6b8d2c41f3302a0e2a0f774b54f5e73c239714"
+      },
+      "state": "ready",
+      "target_digest": "d786d204996a249d5d0c6dad9edc5817ff9ca09c93c1d7aa0987a47c911bd0ca"
     }
   }
 }
