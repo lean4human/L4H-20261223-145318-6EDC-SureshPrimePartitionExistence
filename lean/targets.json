@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261223-145318-6EDC-SureshPrimePartitionExistence",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "d786d204996a249d5d0c6dad9edc5817ff9ca09c93c1d7aa0987a47c911bd0ca",
+      "source": {
+        "revision": "a92fd6a8134deb0d9bc1af7bdd25e3868f54eb1c",
+        "path": "README.md",
+        "sha256": "3ab4cb99f2fc5002ac1e1b142f6b8d2c41f3302a0e2a0f774b54f5e73c239714",
+        "authors": [
+          "Akash Suresh"
+        ],
+        "locator": "OEIS A401145, revision eleven, lines five and eleven. The positivity conjecture, with the starting index from line thirty two.",
+        "prior_credit": "Akash Suresh proposed the conjecture in revision two of OEIS A401145. The Open Math Agents entry gives a parity split. Minhyuk Park and cenyejinxi contributed verifications of a two-part case for even inputs from four through two hundred."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $n$ be a positive integer. For each unordered partition of $n$ into distinct positive integers, let $P$ be the product of its parts. Write $a(n)$ for the number of such partitions with $n+P$ prime. Is the following true for all positive integers $n$? $$a(n)>0\\quad\\Longleftrightarrow\\quad n\\ne 2.$$",
+          "title": "Can every positive integer except two be partitioned into distinct parts whose product plus the integer is prime?",
+          "value": "This asks for existence without a bound on the input or a prescribed number of parts."
+        },
+        "zh": {
+          "statement": "把正整数 $n$ 分拆成若干互不相同的正整数，不计次序。设各部分之积为 $P$，记使 $n+P$ 为素数的分拆数为 $a(n)$。 是否对所有正整数 $n$ 都有 $$a(n)>0\\quad\\Longleftrightarrow\\quad n\\ne 2$$ 成立？",
+          "title": "除了二，每个正整数都能分拆成互异的正整数，使各部分之积加上原数为素数吗？",
+          "value": "原数没有上界，分拆的部分数也没有预先限定。要确定二是否是唯一例外。"
+        }
+      }
+    }
+  }
 }
