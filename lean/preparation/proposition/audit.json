@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Input one contributes via its only distinct partition. Input two fails via its only distinct partition.",
+      "clause": "parts",
+      "conclusion": "Mathlib's distinct partition Finset uses distinct positive parts of the fixed input and excludes ordered-list duplicates.",
+      "definitions": "Positivity of the cardinality is equivalent to the existence of a valid distinct partition with prime sum plus product.",
+      "dependencies": "The cited Open Math Agents reductions rely on hypotheses for odd and even inputs. The verified finite theorem covers only bounded even inputs.",
+      "hypotheses": "The input is positive and the same distinct-part convention is used at every index.",
+      "nonvacuity": "The finite replay gives at least one counted partition for every checked input besides two, while larger inputs are quantified separately.",
+      "quantifiers": "Every positive natural input is within scope, with no finite upper bound.",
+      "scope_and_credit": "The original conjecture is stated by Akash Suresh in line eleven of the fixed edition. The later reductions do not resolve the entire range.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Input one contributes via its only distinct partition. Input two fails via its only distinct partition.",
+      "clause": "count",
+      "conclusion": "The filter counts each partition once and discards exactly those whose sum plus product is composite.",
+      "definitions": "Positivity of the cardinality is equivalent to the existence of a valid distinct partition with prime sum plus product.",
+      "dependencies": "The cited Open Math Agents reductions rely on hypotheses for odd and even inputs. The verified finite theorem covers only bounded even inputs.",
+      "hypotheses": "The input is positive and the same distinct-part convention is used at every index.",
+      "nonvacuity": "The finite replay gives at least one counted partition for every checked input besides two, while larger inputs are quantified separately.",
+      "quantifiers": "Every positive natural input is within scope, with no finite upper bound.",
+      "scope_and_credit": "The original conjecture is stated by Akash Suresh in line eleven of the fixed edition. The later reductions do not resolve the entire range.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Input one contributes via its only distinct partition. Input two fails via its only distinct partition.",
+      "clause": "prime",
+      "conclusion": "The argument of the primality test is the original input added to the full product of the parts.",
+      "definitions": "Positivity of the cardinality is equivalent to the existence of a valid distinct partition with prime sum plus product.",
+      "dependencies": "The cited Open Math Agents reductions rely on hypotheses for odd and even inputs. The verified finite theorem covers only bounded even inputs.",
+      "hypotheses": "The input is positive and the same distinct-part convention is used at every index.",
+      "nonvacuity": "The finite replay gives at least one counted partition for every checked input besides two, while larger inputs are quantified separately.",
+      "quantifiers": "Every positive natural input is within scope, with no finite upper bound.",
+      "scope_and_credit": "The original conjecture is stated by Akash Suresh in line eleven of the fixed edition. The later reductions do not resolve the entire range.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Input one contributes via its only distinct partition. Input two fails via its only distinct partition.",
+      "clause": "total",
+      "conclusion": "The cardinality is taken after applying the exact prime predicate to each distinct partition.",
+      "definitions": "Positivity of the cardinality is equivalent to the existence of a valid distinct partition with prime sum plus product.",
+      "dependencies": "The cited Open Math Agents reductions rely on hypotheses for odd and even inputs. The verified finite theorem covers only bounded even inputs.",
+      "hypotheses": "The input is positive and the same distinct-part convention is used at every index.",
+      "nonvacuity": "The finite replay gives at least one counted partition for every checked input besides two, while larger inputs are quantified separately.",
+      "quantifiers": "Every positive natural input is within scope, with no finite upper bound.",
+      "scope_and_credit": "The original conjecture is stated by Akash Suresh in line eleven of the fixed edition. The later reductions do not resolve the entire range.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Input one contributes via its only distinct partition. Input two fails via its only distinct partition.",
+      "clause": "domain",
+      "conclusion": "The positive natural domain excludes the empty partition at zero and preserves the starting index of the entry.",
+      "definitions": "Positivity of the cardinality is equivalent to the existence of a valid distinct partition with prime sum plus product.",
+      "dependencies": "The cited Open Math Agents reductions rely on hypotheses for odd and even inputs. The verified finite theorem covers only bounded even inputs.",
+      "hypotheses": "The input is positive and the same distinct-part convention is used at every index.",
+      "nonvacuity": "The finite replay gives at least one counted partition for every checked input besides two, while larger inputs are quantified separately.",
+      "quantifiers": "Every positive natural input is within scope, with no finite upper bound.",
+      "scope_and_credit": "The original conjecture is stated by Akash Suresh in line eleven of the fixed edition. The later reductions do not resolve the entire range.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Input one contributes via its only distinct partition. Input two fails via its only distinct partition.",
+      "clause": "positive",
+      "conclusion": "Positive cardinality states that at least one admissible distinct partition exists at that same input.",
+      "definitions": "Positivity of the cardinality is equivalent to the existence of a valid distinct partition with prime sum plus product.",
+      "dependencies": "The cited Open Math Agents reductions rely on hypotheses for odd and even inputs. The verified finite theorem covers only bounded even inputs.",
+      "hypotheses": "The input is positive and the same distinct-part convention is used at every index.",
+      "nonvacuity": "The finite replay gives at least one counted partition for every checked input besides two, while larger inputs are quantified separately.",
+      "quantifiers": "Every positive natural input is within scope, with no finite upper bound.",
+      "scope_and_credit": "The original conjecture is stated by Akash Suresh in line eleven of the fixed edition. The later reductions do not resolve the entire range.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Input one contributes via its only distinct partition. Input two fails via its only distinct partition.",
+      "clause": "except",
+      "conclusion": "The biconditional includes nonexistence at two. It makes no assumption limiting the number of parts.",
+      "definitions": "Positivity of the cardinality is equivalent to the existence of a valid distinct partition with prime sum plus product.",
+      "dependencies": "The cited Open Math Agents reductions rely on hypotheses for odd and even inputs. The verified finite theorem covers only bounded even inputs.",
+      "hypotheses": "The input is positive and the same distinct-part convention is used at every index.",
+      "nonvacuity": "The finite replay gives at least one counted partition for every checked input besides two, while larger inputs are quantified separately.",
+      "quantifiers": "Every positive natural input is within scope, with no finite upper bound.",
+      "scope_and_credit": "The original conjecture is stated by Akash Suresh in line eleven of the fixed edition. The later reductions do not resolve the entire range.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "8d13b51bb151d41b99bde3a06a547e493ad9e9cf382d57a51269327712ae617b",
+  "repository": "lean4human/L4H-20261223-145318-6EDC-SureshPrimePartitionExistence",
+  "reviewer_operation": "site-review-18ETj0HgicyAsIskD0pgPG8WvrQplQZyGX3Jo6griys",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Every positive natural input is within scope, with no finite upper bound. The target makes positivity equivalent to the input being different from two. It includes the zero case at two. The original conjecture is stated by Akash Suresh in line eleven of the fixed edition. The later reductions do not resolve the entire range.",
+  "source_digest": "3ab4cb99f2fc5002ac1e1b142f6b8d2c41f3302a0e2a0f774b54f5e73c239714",
+  "target_id": "proposition"
+}
